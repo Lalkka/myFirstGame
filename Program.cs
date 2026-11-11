@@ -81,7 +81,7 @@ namespace урок_8
                 pointMax += 2;
                 while (true)
                 {
-                    if (hp == 0) { game = false; break; }
+                    if (hp <= 0) { game = false; break; }
                     if (pointMax == pointHave) { game = false; break; }
                     Console.SetCursorPosition(mapY + 2, mapX - 2);
                     Console.WriteLine("W,A,S,D управление, Q Выход, E Дальше");
@@ -167,7 +167,7 @@ namespace урок_8
                 }
                 Console.Clear();
             }
-            if (hp >= 0)
+            if (hp > 0)
             {
                 Console.Clear();
                 Console.SetCursorPosition(0, 0);
@@ -178,10 +178,10 @@ namespace урок_8
             {
                 Console.Clear();
                 Console.SetCursorPosition(0, 0);
-                Console.Write($"\tВы погибли, игра Окончена\n\t ◈ - {pointHave}");
+                Console.Write($"\tВы погибли, игра Окончена\n\t ◈ - {pointHave}/{pointMax}");
                 Console.ReadKey();
             }
         }
     }
 }
-//Я ЗАКОНЧИЛ, МНЕ ПОНАДОБИЛОСЬ ВСЕГО ТО 7 ЧАСОВ
+//Я ЗАКОНЧИЛ, МНЕ ПОНАДОБИЛОСЬ ВСЕГО ТО 8 ЧАСОВ
