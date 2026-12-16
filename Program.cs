@@ -99,6 +99,7 @@ namespace урок_8
                         }
                     }
                     pointMax += 2;
+                    //тут темка которая показывает на секунду где бомбы при обновлении подземелья
                     for (int x = 0; x < mapX; x++)
                     {
                         for (int y = 0; y < mapY; y++)
@@ -153,6 +154,7 @@ namespace урок_8
                         else if (key.Key == ConsoleKey.A) nextX--;
                         else if (key.Key == ConsoleKey.S) nextY++;
                         else if (key.Key == ConsoleKey.D) nextX++;
+
                         else if (key.Key == ConsoleKey.Q) { session = false; break; }
                         else if (key.Key == ConsoleKey.E) break;
                         else if (key.Key == ConsoleKey.C)
@@ -191,7 +193,7 @@ namespace урок_8
                             }
                         }
 
-                        //взаимодействие на карте
+                        //триггеры
                         if (mapSize[nextX, nextY] == point)
                         {
                             Task.Run(() => Console.Beep(1000, 200));
